@@ -1,7 +1,7 @@
 {
   "dealership": "Lexus Of Kelowna",
-  "generated_at": "2026-12-10T03:07:29",
-  "vehicle_count": 103,
+  "generated_at": "2026-12-10T03:14:43",
+  "vehicle_count": 96,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -661,28 +661,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Lexus IS 350 F Sport 3in Kelowna",
-      "vin": "JTHGZ1E26T5052713",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/37b6f1e32726.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "IS",
-      "condition": "new",
-      "price": 69966.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Lexus IS 350 F Sport 3in Kelowna",
-      "vin": "JTHGZ1E22T5053065",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/0a001720a196.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "IS",
-      "condition": "new",
-      "price": 69966.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Lexus NX 350in Kelowna",
       "vin": "2T2GGCEZ9TC119805",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/e4e2e135f817.html",
@@ -702,17 +680,6 @@
       "model": "NX",
       "condition": "new",
       "price": 57680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Lexus NX Premiumin Kelowna",
-      "vin": "2T2GGCEZ1TC136002",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/6e40ea4b8bdb.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "new",
-      "price": 58330.0,
       "price_currency": "CAD"
     },
     {
@@ -760,17 +727,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Lexus NX 350 Premuimin Kelowna",
-      "vin": "2T2GGCEZ8TC137163",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/363030d9ac3d.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "new",
-      "price": 58535.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Lexus NX 350 Luxuryin Kelowna",
       "vin": "2T2GGCEZ8TC130732",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/90cb44cc0442.html",
@@ -782,36 +738,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Lexus NX 350h Premiumin Kelowna",
-      "vin": "2T2GKCEZ2TC086807",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/fdbd38c96823.html",
+      "name": "New 2026 Lexus NX 450h+ Executivein Kelowna",
+      "vin": "JTJHKCFZ3T2109482",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/daf5172ab698.html",
       "year": 2026,
       "make": "Lexus",
       "model": "NX",
       "condition": "new",
-      "price": 61275.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Lexus NX 350h Luxuryin Kelowna",
-      "vin": "2T2GKCEZ1TC086510",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/31e726d3c0cc.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "new",
-      "price": 64765.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Lexus NX 450h+ Ultra Premiumin Kelowna",
-      "vin": "JTJHKCFZ8T2109218",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/11ae7a9103a9.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "new",
-      "price": 62590.0,
+      "price": 79205.0,
       "price_currency": "CAD"
     },
     {
@@ -827,13 +761,13 @@
     },
     {
       "name": "New 2026 Lexus RX 350 Luxuryin Kelowna",
-      "vin": "2T2BAMCA4TC132816",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/ad043dab7966.html",
+      "vin": "2T2BAMCA3TC128658",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/06e5c78c7a39.html",
       "year": 2026,
       "make": "Lexus",
       "model": "RX",
       "condition": "new",
-      "price": 70899.0,
+      "price": 71549.0,
       "price_currency": "CAD"
     },
     {
@@ -889,17 +823,6 @@
       "model": "UX",
       "condition": "new",
       "price": 56033.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Lexus UX 300hin Kelowna",
-      "vin": "JTHUCJDH0T2021081",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/142d57bc4a5a.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "new",
-      "price": 53758.0,
       "price_currency": "CAD"
     },
     {
@@ -1024,17 +947,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Lexus UX 300h Premiumin Kelowna",
-      "vin": "JTHUCJDH4T2021679",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/3d93d7452106.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "new",
-      "price": 48294.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2027 Lexus IS 350 Luxuryin Kelowna",
       "vin": "JTHBZ1E25V5053445",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/629b4a6f976e.html",
@@ -1043,6 +955,17 @@
       "model": "IS",
       "condition": "new",
       "price": 59834.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Lexus LX 600in Kelowna",
+      "vin": "JTJMB7CX6V4107368",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/e32d38364df2.html",
+      "year": 2027,
+      "make": "Lexus",
+      "model": "LX",
+      "condition": "new",
+      "price": 144735.0,
       "price_currency": "CAD"
     }
   ]

@@ -4,7 +4,7 @@
 
 ## Inventory
 - [Used vehicles](https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/): 67 vehicles, updated regularly
-- [New vehicles](https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/): 36 vehicles, updated regularly
+- [New vehicles](https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/new/): 29 vehicles, updated regularly
 - [Inventory feed](https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/inventory.json): structured JSON, index of all vehicles with VIN, year, make, model and price; full details are on each vehicle page
 
 ## Resources
