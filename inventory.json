@@ -1,6 +1,6 @@
 {
   "dealership": "Lexus Of Kelowna",
-  "generated_at": "2026-12-10T03:14:43",
+  "generated_at": "2026-12-11T00:26:49",
   "vehicle_count": 96,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -18,7 +18,7 @@
       "vin": "5J8YD4H28KL804912",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/c1bd29462aaa.html",
       "condition": "used",
-      "price": 32995.0,
+      "price": 29900.0,
       "price_currency": "CAD"
     },
     {
@@ -58,7 +58,7 @@
       "vin": "JA4AT4AA9LZ606370",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/a58f8e215ac5.html",
       "condition": "used",
-      "price": 24995.0,
+      "price": 22500.0,
       "price_currency": "CAD"
     },
     {
@@ -82,7 +82,7 @@
       "vin": "JTHGZ1E29M5021294",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/351ffa962ae5.html",
       "condition": "used",
-      "price": 44995.0,
+      "price": 43500.0,
       "price_currency": "CAD"
     },
     {
@@ -142,19 +142,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford F-150 2023 for salein Kelowna",
-      "vin": "1FTFW1E82PFB72924",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/0f4de46228da.html",
+      "name": "Lexus IS 2023 for salein Kelowna",
+      "vin": "JTHC81F22P5050933",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/c1d0da9ce4cd.html",
       "condition": "used",
-      "price": 53800.0,
+      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus IS 300 2023 for salein Kelowna",
-      "vin": "JTHC81F22P5050933",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/883f56ddda98.html",
+      "name": "Lexus RZ 450e 2023 for salein Kelowna",
+      "vin": "JTJAAAAB5PA000584",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/e267b0d20222.html",
       "condition": "used",
-      "price": 42995.0,
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -186,7 +186,7 @@
       "vin": "2T2BBMCA8RC027427",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/0e487c490bd4.html",
       "condition": "used",
-      "price": 59995.0,
+      "price": 56700.0,
       "price_currency": "CAD"
     },
     {
@@ -210,7 +210,7 @@
       "vin": "JTHL9JBH2R2073589",
       "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/697a519e7da5.html",
       "condition": "used",
-      "price": 39995.0,
+      "price": 38900.0,
       "price_currency": "CAD"
     },
     {
@@ -238,9 +238,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus IS 350 2026 for salein Kelowna",
+      "name": "Lexus IS 2026 for salein Kelowna",
       "vin": "JTHGZ1E29T5048820",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/0668ea528aab.html",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/ca4af73e1bb6.html",
       "condition": "used",
       "price": 67995.0,
       "price_currency": "CAD"
@@ -338,7 +338,7 @@
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "used",
-      "price": 24995.0,
+      "price": 22500.0,
       "price_currency": "CAD"
     },
     {
@@ -371,7 +371,7 @@
       "make": "Lexus",
       "model": "IS",
       "condition": "used",
-      "price": 44995.0,
+      "price": 43500.0,
       "price_currency": "CAD"
     },
     {
@@ -474,25 +474,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150in Kelowna",
-      "vin": "1FTFW1E82PFB72924",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/db1be1170ba8.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150in Kelowna",
-      "condition": "used",
-      "price": 53800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Lexus IS 300 Premiumin Kelowna",
+      "name": "2023 Lexus IS Premiumin Kelowna",
       "vin": "JTHC81F22P5050933",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/143e6a3fce24.html",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/8882639b2b6c.html",
       "year": 2023,
       "make": "Lexus",
       "model": "IS",
       "condition": "used",
       "price": 42995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Lexus RZ 450e Luxuryin Kelowna",
+      "vin": "JTJAAAAB5PA000584",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/80c6fc7cfcc0.html",
+      "year": 2023,
+      "make": "Lexus",
+      "model": "RZ",
+      "condition": "used",
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -525,7 +525,7 @@
       "make": "Lexus",
       "model": "RX",
       "condition": "used",
-      "price": 59995.0,
+      "price": 56700.0,
       "price_currency": "CAD"
     },
     {
@@ -580,7 +580,7 @@
       "make": "Lexus",
       "model": "UX",
       "condition": "used",
-      "price": 39995.0,
+      "price": 38900.0,
       "price_currency": "CAD"
     },
     {
@@ -628,9 +628,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus IS 350 F Sport Series 3in Kelowna",
+      "name": "2026 Lexus IS F Sport Series 3in Kelowna",
       "vin": "JTHGZ1E29T5048820",
-      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/7fe0cbb4e5f6.html",
+      "url": "https://willyml1979-dotcom.github.io/lexus-of-kelowna-mirror/used/4e5b9166a10e.html",
       "year": 2026,
       "make": "Lexus",
       "model": "IS",
